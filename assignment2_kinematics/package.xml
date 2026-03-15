@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>kinematics_assignment</name>
+  <version>0.0.0</version>
+  <description>Kinematics assignment of the robotics course</description>
+  <maintainer email="moletta@kth.se">marco</maintainer>
+  <license>BSD</license>
+
+  <!-- normal run-time deps -->
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+
+  <!-- ✨ tell colcon this is a pure-Python (ament_python) package -->
+  <buildtool_depend>ament_python</buildtool_depend>
+  <build_depend>ament_python</build_depend>
+  <exec_depend>ament_python</exec_depend>
+
+  <export>
+    <!-- ✨ THE IMPORTANT BIT -->
+    <build_type>ament_python</build_type>
+  </export>
+</package>
